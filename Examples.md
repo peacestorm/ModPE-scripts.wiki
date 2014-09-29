@@ -14,5 +14,13 @@ This will add a custom functionally spawn egg that spawns a Zombie with the Play
 ## Custom join message
 
 `function newLevel() {`                                                                                       
-    `clientMessage(ChatColor.GREEN+"This is a join message");`                                                   
+    `clientMessage("This is a join message");`                                                   
 `};`                                                                                                                                                                                                 `
+
+## Kill command
+
+`function procCmd(cmd) {`                                                                                         
+    `cmd = cmd.toLowerCase();`                                                                                    
+    `if (cmd == "kill"){`                                                                                         
+        `Player.setHealth(0);`                                                                                    
+`}}`                                                                                                               
