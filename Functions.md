@@ -8,4 +8,12 @@
 
 `function newLevel() {`                                                                                             
     `//Your code here`                                                                                              
-`};       `                                                                                                  
+`};       `                                                                                                          
+
+## procCmd
+
+`function procCmd(cmd) {`                                                                                          
+    `cmd = cmd.toLowerCase();`                                                                                     
+    `if (cmd == "//Here your command"){`                                                                          
+        `//Here your code;`                                                                                       
+`}}`                                                                                                                  
