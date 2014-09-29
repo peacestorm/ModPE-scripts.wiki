@@ -6,3 +6,6 @@
 
 ### ModPE.showTipMessage
 `ModPE.showTipMessage("message");`
+
+### ModPE.setFoodItem
+`ModPE.setFoodItem(itemid,"texture",texturetype,healhalfhearts,"name");`
