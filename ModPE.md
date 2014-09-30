@@ -9,3 +9,7 @@
 
 ### ModPE.setFoodItem
 `ModPE.setFoodItem(itemid,"texture",texturetype,healhalfhearts,"name");`
+
+### ModPE.resetImages
+`ModPE.resetImages();`                                                                                             
+* This will reset all overrided textures
