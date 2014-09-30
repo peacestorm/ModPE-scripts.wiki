@@ -19,16 +19,16 @@
 
 ## Kill command
 
-`function procCmd(cmd) {`                                                                                         
-    `cmd = cmd.toLowerCase();`                                                                                    
-    `if (cmd == "kill"){`                                                                                         
-        `Player.setHealth(0);`                                                                                    
-`}}`                                                                                                               
+    function procCmd(cmd) {                                                                              
+        cmd = cmd.toLowerCase();
+        if (cmd == "kill"){`
+            Player.setHealth(0);
+    }}                                                                                                           
 
 ## Custom leave message
-`function leaveGames() {`                                                                                       
-    `print("This is a leave message");`                                                   
-`};                                                                                                                                                                                                  `
+    function leaveGames() {
+        print("This is a leave message");
+    };
 
 ***
 
