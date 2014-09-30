@@ -25,6 +25,10 @@
         `Player.setHealth(0);`                                                                                    
 `}}`                                                                                                               
 
+## Custom leave message
+`function leaveGames() {`                                                                                       
+    `print("This is a leave message");`                                                   
+`};                                                                                                                                                                                                  `
 
 ***
 
