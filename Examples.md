@@ -13,9 +13,9 @@
 
 ## Custom join message
 
-`function newLevel() {`                                                                                       
-    `clientMessage("This is a join message");`                                                   
-`};                                                                                                                                                                                                  `
+    function newLevel() {
+        clientMessage("This is a join message");
+    };
 
 ## Kill command
 
