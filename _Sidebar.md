@@ -1,0 +1,1 @@
+You are free to use the script examples in your own mods!
