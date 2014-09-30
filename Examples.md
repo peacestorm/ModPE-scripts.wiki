@@ -9,7 +9,7 @@
 `Entity.setRenderType(zombie,3);`                                                                                
 `}}`
 
-This will add a custom functionally spawn egg that spawns a Zombie with the Player render type.
+* This will add a custom functionally spawn egg that spawns a Zombie with the Player render type.
 
 ## Custom join message
 
