@@ -9,3 +9,6 @@
 
 ### Level.setTile
     Level.setTile(x,y,z,blockid);
+
+### Level.getWorldDir
+    Level.getWorldDir();
