@@ -16,3 +16,6 @@
 
 ### ModPE.setGameSpeed
     ModPE.setGameSpeed(speedinticks);
+
+### ModPE.leaveGame
+    ModPE.leaveGame();
