@@ -13,3 +13,6 @@
 ### ModPE.resetImages
     ModPE.resetImages();
 * This will reset all overrided textures
+
+### ModPE.setGameSpeed
+    ModPE.setGameSpeed(speedinticks);
