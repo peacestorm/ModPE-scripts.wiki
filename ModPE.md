@@ -10,6 +10,10 @@
 ### ModPE.setFoodItem
     ModPE.setFoodItem(itemid,"texture",texturetype,healhalfhearts,"name");
 
+### ModPE.getMinecraftVersion
+    ModPE.getMinecraftVersion();
+* This will return the Minecraft PE version used by the player
+
 ### ModPE.resetImages
     ModPE.resetImages();
 * This will reset all overrided textures
@@ -19,3 +23,4 @@
 
 ### ModPE.leaveGame
     ModPE.leaveGame();
+* This will quit the player to the main screen
