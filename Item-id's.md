@@ -41,3 +41,9 @@
 | 45            | Brick Block      |
 | 46            | TNT              |
 | 47            | Bookshelf        |
+| 47            | Bookshelf        |
+| 47            | Bookshelf        |
+| 48            | Moss Stone       |
+| 49            | Obsidian         |
+| 50            | Torch            |
+| 51            | Fire             |
