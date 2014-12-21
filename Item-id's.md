@@ -10,10 +10,8 @@
 | 7	        | Bedrock          |
 | 8	        | Water            |
 | 9	        | Stationary water |
-| 8	Water
-|	9	9	Stationary water D
-|	10	A	Lava D
-|	11	B	Stationary lava D
+| 10            | Lava             |
+| 11            | Stationary lava  |
 	12	C	Sand
 	13	D	Gravel
 	14	E	Gold Ore
