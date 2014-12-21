@@ -5,10 +5,10 @@
 | 2             | Grass Block   |
 | 3             | Dirt          |
 | 4             | Cobblestone   |
-| 5             | Wooden Plank
-|	6	6	Sapling D
-|	7	7	Bedrock
-|	8	8	Water D
+| 5             | Wooden Plank  |
+| 6	        | Sapling       |
+| 7	        | Bedrock       |
+| 8	Water
 |	9	9	Stationary water D
 |	10	A	Lava D
 |	11	B	Stationary lava D
