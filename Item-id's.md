@@ -12,15 +12,15 @@
 | 9	        | Stationary water |
 | 10            | Lava             |
 | 11            | Stationary lava  |
-	12	C	Sand
-	13	D	Gravel
-	14	E	Gold Ore
-	15	F	Iron Ore
-	16	10	Coal Ore
-	17	11	Wood D B
-	18	12	Leaves D B
-	19	13	Sponge
-	20	14	Glass
+| 12            | Sand             |
+| 13            | Gravel           |
+| 14            | Gold Ore         |
+| 15            | Iron Ore         |
+| 16            | Coal Ore         |
+| 17            | Wood             |
+| 18            | Leaves           |
+| 19            | Sponge           |
+| 20            | Glass            |
 	21	15	Lapis Lazuli Ore
 	22	16	Lapis Lazuli Block
 	24	18	Sandstone D
