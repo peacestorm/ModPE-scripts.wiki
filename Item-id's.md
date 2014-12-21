@@ -1,0 +1,43 @@
+| Item id       | Block/Item    |
+| ------------- |:-------------:|
+| 0             | Air           |
+| 1             | Stone         |
+| 2             | Grass Block   |
+| 3             | Dirt          |
+| 4             | Cobblestone   |
+| 5             | Wooden Plank
+|	6	6	Sapling D
+|	7	7	Bedrock
+|	8	8	Water D
+|	9	9	Stationary water D
+|	10	A	Lava D
+|	11	B	Stationary lava D
+	12	C	Sand
+	13	D	Gravel
+	14	E	Gold Ore
+	15	F	Iron Ore
+	16	10	Coal Ore
+	17	11	Wood D B
+	18	12	Leaves D B
+	19	13	Sponge
+	20	14	Glass
+	21	15	Lapis Lazuli Ore
+	22	16	Lapis Lazuli Block
+	24	18	Sandstone D
+	26	1A	Bed D
+	27	1B	Powered Rail
+	30	1E	Cobweb
+	31	1F	Tall Grass
+	32	20	Dead Bush
+	35	23	Wool D B
+	37	25	Dandelion
+	38	26	Poppy D B
+	39	27	Brown Mushroom
+	40	28	Red Mushroom
+	41	29	Gold Block
+	42	2A	Iron Block
+	43	2B	Double Stone SlabD
+	44		Stone SlabD
+	45		Brick Block
+46	2E	TNT
+	47		Bookshelf
