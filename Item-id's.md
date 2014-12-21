@@ -37,7 +37,7 @@
 | 41            | Gold Block       |
 | 42            | Iron Block       |
 | 43            | Double Stone Slab |
-| 44		| Stone Slab       |
+| 44		    | Stone Slab       |
 | 45            | Brick Block      |
 | 46            | TNT              |
 | 47            | Bookshelf        |
@@ -47,3 +47,11 @@
 | 49            | Obsidian         |
 | 50            | Torch            |
 | 51            | Fire             |
+| 52            | Monster Spawner  |
+| 53            | Oak Wood Stairs  |
+| 54            | Chest            |
+| 56            | Diamond Ore      |
+| 57            | Diamond Block    |
+| 58            | Crafting Table   |
+| 59            | Seeds            |
+| 60            | Farmland         |
