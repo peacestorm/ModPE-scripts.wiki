@@ -21,11 +21,11 @@
 | 18            | Leaves           |
 | 19            | Sponge           |
 | 20            | Glass            |
-	21	15	Lapis Lazuli Ore
-	22	16	Lapis Lazuli Block
-	24	18	Sandstone D
-	26	1A	Bed D
-	27	1B	Powered Rail
+| 21	        | Lapis Lazuli Ore |
+| 22            | Lapis Lazuli Block |
+| 24            | Sandstone        |
+| 26            | Bed              |
+| 27            | Powered Rail     |
 	30	1E	Cobweb
 	31	1F	Tall Grass
 	32	20	Dead Bush
