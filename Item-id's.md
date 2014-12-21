@@ -1,13 +1,15 @@
-| Item id       | Block/Item    |
-| ------------- |:-------------:|
-| 0             | Air           |
-| 1             | Stone         |
-| 2             | Grass Block   |
-| 3             | Dirt          |
-| 4             | Cobblestone   |
-| 5             | Wooden Plank  |
-| 6	        | Sapling       |
-| 7	        | Bedrock       |
+| Item id       | Block/Item       |
+| ------------- |:----------------:|
+| 0             | Air              |
+| 1             | Stone            |
+| 2             | Grass Block      |
+| 3             | Dirt             |
+| 4             | Cobblestone      |
+| 5             | Wooden Plank     |
+| 6	        | Sapling          |
+| 7	        | Bedrock          |
+| 8	        | Water            |
+| 9	        | Stationary water |
 | 8	Water
 |	9	9	Stationary water D
 |	10	A	Lava D
