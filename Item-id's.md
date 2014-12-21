@@ -26,11 +26,11 @@
 | 24            | Sandstone        |
 | 26            | Bed              |
 | 27            | Powered Rail     |
-	30	1E	Cobweb
-	31	1F	Tall Grass
-	32	20	Dead Bush
-	35	23	Wool D B
-	37	25	Dandelion
+| 30	        | Cobweb           |
+| 31            | Tall Grass       |
+| 32            | Dead Bush        |
+| 35            | Wool             |
+| 37            | Dandelion        |
 	38	26	Poppy D B
 	39	27	Brown Mushroom
 	40	28	Red Mushroom
