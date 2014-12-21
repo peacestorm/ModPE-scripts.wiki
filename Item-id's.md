@@ -31,13 +31,13 @@
 | 32            | Dead Bush        |
 | 35            | Wool             |
 | 37            | Dandelion        |
-	38	26	Poppy D B
-	39	27	Brown Mushroom
-	40	28	Red Mushroom
-	41	29	Gold Block
-	42	2A	Iron Block
-	43	2B	Double Stone SlabD
-	44		Stone SlabD
-	45		Brick Block
-46	2E	TNT
-	47		Bookshelf
+| 38            | Poppy            |
+| 39            | Brown Mushroom   |
+| 40            | Red Mushroom     |
+| 41            | Gold Block       |
+| 42            | Iron Block       |
+| 43            | Double Stone Slab |
+| 44		| Stone Slab       |
+| 45            | Brick Block      |
+| 46            | TNT              |
+| 47            | Bookshelf        |
