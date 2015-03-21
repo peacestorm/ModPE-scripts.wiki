@@ -5,7 +5,8 @@
     Player.addItemCreativeInv(500,1,0);
 
     function useItem(x, y, z, itemId, blockId, side){
-    if(itemId == 500){var zombie = Level.spawnMob(x,y+1,z,32,"mob/zombie.png");
+    if(itemId == 500){
+    var zombie = Level.spawnMob(x,y+1,z,32,"mob/zombie.png");
     Entity.setRenderType(zombie,3);
     }}
 
