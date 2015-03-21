@@ -31,6 +31,15 @@
         print("This is a leave message");
     };
 
-***
+## Check if the function is compatible with the player's BlockLauncher version (thanks zhuowei)
+    function useItem(x, y, z, itemId, blockId, side) {
+        if (ModPE.destroyUniverse) { //if the method exists (replace the ModPE.destroyUniverse with the function you want to use
+            ModPE.destroyUniverse(); //run it
+        } else {
+            //alternative function
+            clientMessage("Sorry, you gotta destroy the universe yourself");
+        }
+    }
+*** 
 
 More examples coming soon!
