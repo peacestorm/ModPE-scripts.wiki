@@ -1,4 +1,4 @@
-## Custom mob + functionally spawn egg
+## Custom mob + spawn egg
 
     ModPE.setItem(500,"spawn_egg",7,"Spawn Zombie Player");
 
@@ -10,7 +10,7 @@
     Entity.setRenderType(zombie,3);
     }}
 
-* This will add a custom functionally spawn egg that spawns a Zombie with the Player render type.
+* This will add a custom spawn egg that spawns a Zombie with the Player render type.
 
 ## Custom join message
 
