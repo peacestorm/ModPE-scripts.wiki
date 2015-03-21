@@ -40,6 +40,9 @@
             clientMessage("Sorry, you gotta destroy the universe yourself");
         }
     }
+
+## Spawn particles when looking at / tapping on a block
+Coming soon
 *** 
 
 More examples coming soon!
