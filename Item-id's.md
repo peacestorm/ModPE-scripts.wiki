@@ -61,38 +61,38 @@
 |66|Rail|
 |67|Cobblestone Stairs|
 |68|Wall Sign|
-|69|Iron Door|
+|69||
 |70||
-|71||
+|71|Iron Door|
 |72||
-|73||
-|74||
+|73|Redstone Ore|
+|74|Glowing Redstone Ore|
 |75||
 |76||
 |77||
-|78||
+|78|Snow Cover|
 |79||
-|80||
-|81||
-|82||
-|83||
+|80|Snow|
+|81|Cactus|
+|82|Clay|
+|83|Sugar Cane|
 |84||
-|85||
-|86||
-|87||
+|85|Fence|
+|86|Pumpkin|
+|87|Netherrack|
 |88||
-|89||
+|89|Glowstone|
 |90||
-|91||
-|92||
+|91|Jack o'Lantern|
+|92|Cake Block|
 |93||
 |94||
-|95||
-|96||
+|95|Invisible Bedrock|
+|96|Trapdoor|
 |97||
-|98||
-|99||
-|100||
+|98|Stone Brick|
+|99|Huge Brown Mushroom|
+|100|Huge Red Mushroom|
 |101||
 |102||
 |103||
