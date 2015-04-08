@@ -1,1 +1,1 @@
-You are free to use the script examples in your own mods!
+You are free to use the script examples in your own mods! I really appreciate it if you put my name somewhere in the mod's credits, this is not required though!
