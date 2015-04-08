@@ -24,3 +24,13 @@
 ### ModPE.leaveGame
     ModPE.leaveGame();
 * This will quit the player to the main screen
+
+### ModPE.takeScreenshot
+    ModPE.takeScreenshot(String fileName);
+* This will take a screenshot with the chosen fileName
+
+### ModPE.joinServer
+    ModPE.joinServer(String serverAddress, int port);
+
+### ModPE.langedit
+    ModPE.langedit(String option, String data);
