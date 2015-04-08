@@ -56,12 +56,12 @@
 |61|Furnace|
 |62|Burning Furnace|
 |63|Sign Post|
-|64
-|65||
-|66||
-|67||
-|68||
-|69||
+|64|Wooden Door|
+|65|Ladder|
+|66|Rail|
+|67|Cobblestone Stairs|
+|68|Wall Sign|
+|69|Iron Door|
 |70||
 |71||
 |72||
