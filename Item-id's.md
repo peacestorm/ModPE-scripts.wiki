@@ -93,20 +93,20 @@
 |98|Stone Brick|
 |99|Huge Brown Mushroom|
 |100|Huge Red Mushroom|
-|101||
-|102||
-|103||
-|104||
-|105||
-|106||
-|107||
-|108||
-|109||
-|110||
-|111||
-|112||
+|101|Iron Bars|
+|102|Glass Pane|
+|103|Melon|
+|104|Pumpkin Stem|
+|105|Melon Stem|
+|106|Vines|
+|107|Fence Gate|
+|108|Brick Stairs|
+|109|Stone Brick Stairs|
+|110|Mycelium|
+|111|Lily Pad|
+|112|Nether Brick|
 |113||
-|114||
+|114|Nether Brick Stairs|
 |115||
 |116||
 |117||
