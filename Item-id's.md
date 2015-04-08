@@ -37,7 +37,7 @@
 | 41            | Gold Block       |
 | 42            | Iron Block       |
 | 43            | Double Stone Slab |
-| 44		    | Stone Slab       |
+| 44	        | Stone Slab       |
 | 45            | Brick Block      |
 | 46            | TNT              |
 | 47            | Bookshelf        |
@@ -55,3 +55,11 @@
 | 58            | Crafting Table   |
 | 59            | Seeds            |
 | 60            | Farmland         |
+| 60            | Farmland         |
+| 60            | Farmland         |
+|61|Furnace|
+|62|Burning Furnace|
+|63|Sign Post|
+
+***
+Please help me extending this list!
