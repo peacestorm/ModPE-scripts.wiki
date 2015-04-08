@@ -112,29 +112,29 @@
 |117||
 |118||
 |119||
-|120||
-|121||
+|120|End Portal Frame|
+|121|End Stone|
 |122||
 |123||
 |124||
 |125||
 |126||
-|127||
-|128||
-|129||
+|127|Cocoa|
+|128|Sandstone Stairs|
+|129|Emerald Ore|
 |130||
 |131||
 |132||
-|133||
-|134||
-|135||
-|136||
+|133|Block of Emerald|
+|134|Spruce Wood Stairs|
+|135|Birch Wood Stairs|
+|136|Jungle Wood Stairs|
 |137||
 |138||
-|139||
+|139|Cobblestone Wall|
 |140||
-|141||
-|142||
+|141|Carrots|
+|142|Potato|
 |143||
 |144||
 |145||
@@ -147,26 +147,26 @@
 |152||
 |153||
 |154||
-|155||
-|156||
-|157||
-|158||
-|159||
+|155|Block of Quartz|
+|156|Quartz Stairs|
+|157|Wooden Double Slab|
+|158|Wooden Slab|
+|159|Stained Clay|
 |160||
 |161||
 |162||
-|163||
-|164||
+|163|Acacia Wood Stairs|
+|164|Dark Oak Wood Stairs|
 |165||
 |166||
 |167||
 |168||
 |169||
-|170||
-|171||
-|172||
-|173||
-|174||
+|170|Hay Block|
+|171|Carpet|
+|172|Hardened Clay|
+|173|Block of Coal|
+|174|Packed Ice|
 |175||
 |176||
 |177||
@@ -235,19 +235,19 @@
 |240||
 |241||
 |242||
-|243||
-|244||
-|245||
-|246||
-|247||
-|248||
-|249||
+|243|Podzol|
+|244|Beetroot|
+|245|Stone Cutter|
+|246|Glowing Obsidian|
+|247|Nether Reactor Core|
+|248|Update Game Block (update!)|
+|249|Update Game Block (ate!upd)|
 |250||
 |251||
 |252||
 |253||
 |254||
-|255||
+|255|.name|
 
 ***
 Please help me extending this list!
