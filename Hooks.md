@@ -1,6 +1,6 @@
 ## useItem
 
-    function useItem(x, y, z, itemId, blockId, side){                                                              
+    function useItem(x, y, z, itemId, blockId, side) {                                                              
         //Your code here
     };
 
@@ -16,4 +16,22 @@
         cmd = cmd.toLowerCase();
         if (cmd == "//Here your command"){
             //Here your code;
-    }}
+    }};
+
+## modTick
+
+    function modTick() {
+         //Your code here
+    };
+
+## selectLevelHook
+
+    function selectLevelHook() {
+        //Your code here
+    };
+
+## attackHook
+
+    function attackHook(attacker, victim) {
+        //Your code here
+    };
