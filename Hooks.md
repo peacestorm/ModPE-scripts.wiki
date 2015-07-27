@@ -13,10 +13,9 @@
 ## procCmd
 
     function procCmd(cmd) {
-        cmd = cmd.toLowerCase();
-        if (cmd == "//Here your command"){
-            //Here your code;
-    }};
+        cmd = cmd.split(" ");
+        //Your code here
+    };
 
 ## modTick
 
@@ -33,5 +32,11 @@
 ## attackHook
 
     function attackHook(attacker, victim) {
+        //Your code here
+    };
+
+## entityAddedHook
+
+    function entityAddedHook(entity) {
         //Your code here
     };
