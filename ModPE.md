@@ -1,14 +1,14 @@
 ### ModPE.setItem
-    ModPE.setItem(itemid,"texture",texturetype,"name");
+    ModPE.setItem(int itemId, String texture, int textureType, String itemName);
 
 ### ModPE.overrideTexture
-    ModPE.overrideTexture("the overrided texture","the url of the texture");
+    ModPE.overrideTexture(String textureLocation, String textureUrl);
 
 ### ModPE.showTipMessage
-    ModPE.showTipMessage("message");
+    ModPE.showTipMessage(String message);
 
 ### ModPE.setFoodItem
-    ModPE.setFoodItem(itemid,"texture",texturetype,healhalfhearts,"name");
+    ModPE.setFoodItem(int itemId, String texture, int textureType, int halfHearts, String itemName);
 
 ### ModPE.getMinecraftVersion
     ModPE.getMinecraftVersion();
@@ -19,7 +19,7 @@
 * This will reset all overrided textures
 
 ### ModPE.setGameSpeed
-    ModPE.setGameSpeed(speedinticks);
+    ModPE.setGameSpeed(int speedInTicks);
 
 ### ModPE.leaveGame
     ModPE.leaveGame();
