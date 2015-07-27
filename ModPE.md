@@ -13,10 +13,12 @@
 ### ModPE.getMinecraftVersion
     ModPE.getMinecraftVersion();
 * This will return the Minecraft PE version used by the player
+* This method accepts no parameters
 
 ### ModPE.resetImages
     ModPE.resetImages();
 * This will reset all overrided textures
+* This method accepts no parameters
 
 ### ModPE.setGameSpeed
     ModPE.setGameSpeed(int speedInTicks);
@@ -24,6 +26,7 @@
 ### ModPE.leaveGame
     ModPE.leaveGame();
 * This will quit the player to the main screen
+* This method accepts no parameters
 
 ### ModPE.takeScreenshot
     ModPE.takeScreenshot(String fileName);
