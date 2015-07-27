@@ -265,23 +265,23 @@
 |269|Wooden Shovel
 |270|Wooden Pickaxe|
 |271|Wooden Axe|
-|272||
-|273||
-|274||
-|275||
-|276||
-|277||
-|278||
-|279||
-|280||
-|281||
-|282||
-|283||
-|284||
-|285||
-|286||
-|287||
-|288||
+|272|Stone Sword|
+|273|Stone Shovel|
+|274|Stone Pickaxe|
+|275|Stone Axe|
+|276|Diamond Sword|
+|277|Diamond Shovel|
+|278|Diamond Pickaxe|
+|279|Diamond Axe|
+|280|Stick|
+|281|Bowl|
+|282|Mushroom Stew|
+|283|Gold Sword|
+|284|Gold Shovel|
+|285|Gold Pickaxe|
+|286|Gold Axe|
+|287|String|
+|288|Feather|
 |289||
 |290||
 |291||
