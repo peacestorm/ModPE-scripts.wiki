@@ -259,12 +259,12 @@
 |263|Coal|
 |264|Diamond|
 |265|Iron Ingot|
-|266||
-|267||
-|268||
-|269||
-|270||
-|271||
+|266|Gold Ingot|
+|267|Iron Sword|
+|268|Wooden Sword|
+|269|Wooden Shovel
+|270|Wooden Pickaxe|
+|271|Wooden Axe|
 |272||
 |273||
 |274||
