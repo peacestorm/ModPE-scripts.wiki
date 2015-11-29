@@ -54,6 +54,7 @@
 
 * Level.addParticle(par1int, par2double, par3double, par4double, par5double, par6double, par7double, par8int);
 * Level.biomeIdToName(par1int);
+* Level.canSeeSky(par1int, par2int, par3int);
 * Level.destroyBlock(par1int, par2int, par3int, par4boolean);
 * Level.dropItem(par1double, par2double, par3double, par4double, par5int, par6int, par7int);
 * Level.explode(par1double, par2double, par3double, par4double, par5boolean);
@@ -73,6 +74,7 @@
 * Level.getLightningLevel();
 * Level.getRainLevel();
 * Level.getSignText(par1int, par2int, par3int, par4int);
+* Level.getSpawnerEntityType(par1int, par2int, par3int);
 * Level.getTile(par1int, par2int, par3int);
 * Level.getTime();
 * Level.getWorldDir();
@@ -122,6 +124,9 @@
 * Player.getPointedBlockY();
 * Player.getPointedBlockZ();
 * Player.getPointedEntity();
+* Player.getPointedVecX();
+* Player.getPointedVecY();
+* Player.getPointedVecZ();
 * Player.getSaturation();
 * Player.getSelectedSlotId();
 * Player.getX();
@@ -143,11 +148,14 @@
 * Entity.addEffect(par1Object, par2int, par3int, par4int, par5boolean, par6boolean);
 * Entity.getAll();
 * Entity.getAnimalAge(par1Object);
+* Entity.getArmor(par1Object, par2int);
+* Entity.getArmorDamage(par1Object, par2int);
 * Entity.getEntityTypeId(par1Object);
 * Entity.getHealth(par1Object);
 * Entity.getItemEntityCount(par1Object);
 * Entity.getItemEntityData(par1Object);
 * Entity.getItemEntityId(par1Object);
+* Entity.getMaxHealth(par1Object);
 * Entity.getMobSkin(par1Object);
 * Entity.getNameTag(par1Object);
 * Entity.getPitch(par1Object);
@@ -168,11 +176,13 @@
 * Entity.removeEffect(par1Object, par2int);
 * Entity.rideAnimal(par1Object, par2Object);
 * Entity.setAnimalAge(par1Object, par2int);
+* Entity.setArmor(par1Object, par2int, par3int, par4int);
 * Entity.setCape(par1Object, par2String);
 * Entity.setCarriedItem(par1Object, par2int, par3int, par4int);
 * Entity.setCollisionSize(par1Object, par2double, par3double);
 * Entity.setFireTicks(par1Object, par2int);
 * Entity.setHealth(par1Object, par2int);
+* Entity.setMaxHealth(par1Object, par2int);
 * Entity.setMobSkin(par1Object, par2String);
 * Entity.setNameTag(par1Object, par2String);
 * Entity.setPosition(par1Object, par2double, par3double, par4double);
@@ -191,18 +201,22 @@
 * Item.defineArmor(par1int, par2String, par3int, par4String, par5String, par6int, par7int, par8int);
 * Item.getName(par1int, par2int, par3boolean);
 * Item.isValidItem(par1int);
-* Item.setCategory(par1int, par2int, par3int);
+* Item.setCategory(par1int, par2int);
 * Item.setHandEquipped(par1int, par2boolean);
 * Item.setMaxDamage(par1int, par2int);
 
 * Block.defineBlock(par1int, par2String, par3Object, par4Object, par5Object, par6Object);
 * Block.getAllBlockIds();
+* Block.getDestroyTime(par1int, par2int);
+* Block.getFriction(par1int, par2int);
 * Block.getRenderType(par1int);
 * Block.setColor(par1int, par2Scriptable);
 * Block.setDestroyTime(par1int, par2double);
 * Block.setExplosionResistance(par1int, par2double);
+* Block.setFriction(par1int, par2double);
 * Block.setLightLevel(par1int, par2int);
 * Block.setLightOpacity(par1int, par2int);
+* Block.setRedstoneConsumer(par1int, par2boolean);
 * Block.setRenderLayer(par1int, par2int);
 * Block.setRenderType(par1int, par2int);
 * Block.setShape(par1int, par2double, par3double, par4double, par5double, par6double, par7double, par8int);
@@ -225,6 +239,7 @@
 * function chatReceiveHook(str, sender)
 * function leaveGame()
 * function deathHook(attacker, victim)
+* function redstoneUpdateHook(x, y, z, newCurrent, someBooleanIDontKnow, blockId, blockData)
 * function selectLevelHook()
 * function newLevel()
 * function startDestroyBlock(x, y, z, side)
@@ -318,6 +333,7 @@
 * EntityType.PIG_ZOMBIE;
 * EntityType.PLAYER;
 * EntityType.PRIMED_TNT;
+* EntityType.RABBIT;
 * EntityType.SHEEP;
 * EntityType.SILVERFISH;
 * EntityType.SKELETON;
@@ -354,6 +370,7 @@
 * EntityRenderType.lavaSlime;
 * EntityRenderType.lightningBolt;
 * EntityRenderType.minecart;
+* EntityRenderType.mushroomCow;
 * EntityRenderType.ocelot;
 * EntityRenderType.pig;
 * EntityRenderType.player;
@@ -408,4 +425,11 @@
 
 * DimensionId.NETHER;
 * DimensionId.NORMAL;
+
+* BlockFace.DOWN;
+* BlockFace.EAST;
+* BlockFace.NORTH;
+* BlockFace.SOUTH;
+* BlockFace.UP;
+* BlockFace.WEST;
 
