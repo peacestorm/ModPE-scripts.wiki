@@ -204,6 +204,7 @@
 * Item.setCategory(par1int, par2int);
 * Item.setHandEquipped(par1int, par2boolean);
 * Item.setMaxDamage(par1int, par2int);
+* Item.setProperties(par1int, par2Object);
 
 * Block.defineBlock(par1int, par2String, par3Object, par4Object, par5Object, par6Object);
 * Block.getAllBlockIds();
@@ -231,6 +232,7 @@
 * function attackHook(attacker, victim)
 * function chatHook(str)
 * function destroyBlock(x, y, z, side)
+* function projectileHitEntityHook(projectile, targetEntity)
 * function eatHook(hearts, saturationRatio)
 * function entityAddedHook(entity)
 * function entityRemovedHook(entity)
@@ -243,6 +245,7 @@
 * function selectLevelHook()
 * function newLevel()
 * function startDestroyBlock(x, y, z, side)
+* function projectileHitBlockHook(projectile, blockX, blockY, blockZ, side)
 * function modTick()
 * function useItem(x, y, z, itemid, blockid, side, itemDamage, blockDamage)
 
@@ -290,6 +293,7 @@
 * ParticleType.largeexplode;
 * ParticleType.lava;
 * ParticleType.mobFlame;
+* ParticleType.note;
 * ParticleType.portal;
 * ParticleType.rainSplash;
 * ParticleType.redstone;
@@ -432,4 +436,3 @@
 * BlockFace.SOUTH;
 * BlockFace.UP;
 * BlockFace.WEST;
-
