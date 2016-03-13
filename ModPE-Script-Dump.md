@@ -51,6 +51,7 @@
 * ModPE.setItem(par1int, par2String, par3int, par4String, par5int);
 * ModPE.setItems(par1String);
 * ModPE.setTerrain(par1String);
+* ModPE.setUiRenderDebug(par1boolean);
 * ModPE.showTipMessage(par1String);
 * ModPE.takeScreenshot(par1String);
 
@@ -66,8 +67,10 @@
 * Level.getBrightness(par1int, par2int, par3int);
 * Level.getChestSlot(par1int, par2int, par3int, par4int);
 * Level.getChestSlotCount(par1int, par2int, par3int, par4int);
+* Level.getChestSlotCustomName(par1int, par2int, par3int, par4int);
 * Level.getChestSlotData(par1int, par2int, par3int, par4int);
 * Level.getData(par1int, par2int, par3int);
+* Level.getDifficulty();
 * Level.getFurnaceSlot(par1int, par2int, par3int, par4int);
 * Level.getFurnaceSlotCount(par1int, par2int, par3int, par4int);
 * Level.getFurnaceSlotData(par1int, par2int, par3int, par4int);
@@ -84,6 +87,8 @@
 * Level.playSound(par1double, par2double, par3double, par4String, par5double, par6double);
 * Level.playSoundEnt(par1Object, par2String, par3double, par4double);
 * Level.setChestSlot(par1int, par2int, par3int, par4int, par5int, par6int, par7int);
+* Level.setChestSlotCustomName(par1int, par2int, par3int, par4int, par5String);
+* Level.setDifficulty(par1int);
 * Level.setFurnaceSlot(par1int, par2int, par3int, par4int, par5int, par6int, par7int);
 * Level.setGameMode(par1int);
 * Level.setGrassColor(par1int, par2int, par3int);
@@ -133,6 +138,7 @@
 * Player.getPointedVecY();
 * Player.getPointedVecZ();
 * Player.getSaturation();
+* Player.getScore();
 * Player.getSelectedSlotId();
 * Player.getX();
 * Player.getY();
@@ -156,8 +162,10 @@
 * Entity.getAll();
 * Entity.getAnimalAge(par1Object);
 * Entity.getArmor(par1Object, par2int);
+* Entity.getArmorCustomName(par1Object, par2int);
 * Entity.getArmorDamage(par1Object, par2int);
 * Entity.getEntityTypeId(par1Object);
+* Entity.getExtraData(par1Object, par2String);
 * Entity.getHealth(par1Object);
 * Entity.getItemEntityCount(par1Object);
 * Entity.getItemEntityData(par1Object);
@@ -169,6 +177,7 @@
 * Entity.getRenderType(par1Object);
 * Entity.getRider(par1Object);
 * Entity.getRiding(par1Object);
+* Entity.getTarget(par1Object);
 * Entity.getUniqueId(par1Object);
 * Entity.getVelX(par1Object);
 * Entity.getVelY(par1Object);
@@ -184,19 +193,23 @@
 * Entity.rideAnimal(par1Object, par2Object);
 * Entity.setAnimalAge(par1Object, par2int);
 * Entity.setArmor(par1Object, par2int, par3int, par4int);
+* Entity.setArmorCustomName(par1Object, par2int, par3String);
 * Entity.setCape(par1Object, par2String);
 * Entity.setCarriedItem(par1Object, par2int, par3int, par4int);
 * Entity.setCollisionSize(par1Object, par2double, par3double);
+* Entity.setExtraData(par1Object, par2String, par3String);
 * Entity.setFireTicks(par1Object, par2int);
 * Entity.setHealth(par1Object, par2int);
+* Entity.setImmobile(par1Object, par2boolean);
 * Entity.setMaxHealth(par1Object, par2int);
 * Entity.setMobSkin(par1Object, par2String);
 * Entity.setNameTag(par1Object, par2String);
 * Entity.setPosition(par1Object, par2double, par3double, par4double);
 * Entity.setPositionRelative(par1Object, par2double, par3double, par4double);
-* Entity.setRenderType(par1Object, par2int);
+* Entity.setRenderType(par1Object, par2Object);
 * Entity.setRot(par1Object, par2double, par3double);
 * Entity.setSneaking(par1Object, par2boolean);
+* Entity.setTarget(par1Object, par2Object);
 * Entity.setVelX(par1Object, par2double);
 * Entity.setVelY(par1Object, par2double);
 * Entity.setVelZ(par1Object, par2double);
@@ -206,8 +219,11 @@
 * Item.addFurnaceRecipe(par1int, par2int, par3int);
 * Item.addShapedRecipe(par1int, par2int, par3int, par4Scriptable, par5Scriptable);
 * Item.defineArmor(par1int, par2String, par3int, par4String, par5String, par6int, par7int, par8int);
+* Item.getMaxDamage(par1int);
 * Item.getName(par1int, par2int, par3boolean);
+* Item.getTextureCoords(par1int, par2int);
 * Item.getUseAnimation(par1int);
+* Item.internalNameToId(par1String);
 * Item.isValidItem(par1int);
 * Item.setCategory(par1int, par2int);
 * Item.setEnchantType(par1int, par2int, par3int);
@@ -216,6 +232,7 @@
 * Item.setProperties(par1int, par2Object);
 * Item.setStackedByData(par1int, par2boolean);
 * Item.setUseAnimation(par1int, par2int);
+* Item.translatedNameToId(par1String);
 
 * Block.defineBlock(par1int, par2String, par3Object, par4Object, par5Object, par6Object);
 * Block.defineLiquidBlock(par1int, par2String, par3Object, par4Object);
@@ -223,6 +240,7 @@
 * Block.getDestroyTime(par1int, par2int);
 * Block.getFriction(par1int, par2int);
 * Block.getRenderType(par1int);
+* Block.getTextureCoords(par1int, par2int, par3int);
 * Block.setColor(par1int, par2Scriptable);
 * Block.setDestroyTime(par1int, par2double);
 * Block.setExplosionResistance(par1int, par2double);
@@ -243,18 +261,17 @@
 
 * function attackHook(attacker, victim)
 * function chatHook(str)
+* function continueDestroyBlock(x, y, z, side, progress)
 * function destroyBlock(x, y, z, side)
 * function projectileHitEntityHook(projectile, targetEntity)
 * function eatHook(hearts, saturationRatio)
 * function entityAddedHook(entity)
+* function entityHurtHook(attacker, victim, halfhearts)
 * function entityRemovedHook(entity)
 * function explodeHook(entity, x, y, z, power, onFire)
 * function serverMessageReceiveHook(str)
-* function chatReceiveHook(str, sender)
-* function leaveGame()
 * function deathHook(attacker, victim)
 * function redstoneUpdateHook(x, y, z, newCurrent, someBooleanIDontKnow, blockId, blockData)
-* function selectLevelHook()
 * function newLevel()
 * function startDestroyBlock(x, y, z, side)
 * function projectileHitBlockHook(projectile, blockX, blockY, blockZ, side)
@@ -365,11 +382,11 @@
 * EntityType.ZOMBIE;
 * EntityType.ZOMBIE_VILLAGER;
 
-* EntityRenderType.alltypes;
 * EntityRenderType.arrow;
 * EntityRenderType.bat;
 * EntityRenderType.blaze;
 * EntityRenderType.boat;
+* EntityRenderType.camera;
 * EntityRenderType.chicken;
 * EntityRenderType.cow;
 * EntityRenderType.creeper;
@@ -386,12 +403,14 @@
 * EntityRenderType.item;
 * EntityRenderType.lavaSlime;
 * EntityRenderType.lightningBolt;
+* EntityRenderType.map;
 * EntityRenderType.minecart;
 * EntityRenderType.mushroomCow;
 * EntityRenderType.ocelot;
+* EntityRenderType.painting;
 * EntityRenderType.pig;
 * EntityRenderType.player;
-* EntityRenderType.player2;
+* EntityRenderType.rabbit;
 * EntityRenderType.sheep;
 * EntityRenderType.silverfish;
 * EntityRenderType.skeleton;
@@ -403,9 +422,10 @@
 * EntityRenderType.squid;
 * EntityRenderType.thrownPotion;
 * EntityRenderType.tnt;
-* EntityRenderType.unknown1;
+* EntityRenderType.unknownItem;
 * EntityRenderType.villager;
 * EntityRenderType.villagerZombie;
+* EntityRenderType.witch;
 * EntityRenderType.wolf;
 * EntityRenderType.zombie;
 * EntityRenderType.zombiePigman;
@@ -490,3 +510,16 @@
 * EnchantType.shears;
 * EnchantType.shovel;
 * EnchantType.weapon;
+
+* BlockRenderLayer.alpha;
+* BlockRenderLayer.alpha_seasons;
+* BlockRenderLayer.alpha_single_side;
+* BlockRenderLayer.blend;
+* BlockRenderLayer.doubleside;
+* BlockRenderLayer.far;
+* BlockRenderLayer.opaque;
+* BlockRenderLayer.opaque_seasons;
+* BlockRenderLayer.seasons_far;
+* BlockRenderLayer.seasons_far_alpha;
+* BlockRenderLayer.water;
+
