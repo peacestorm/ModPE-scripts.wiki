@@ -27,6 +27,8 @@
 * spawnCow(par1double, par2double, par3double, par4String);
 * spawnPigZombie(par1double, par2double, par3double, par4int, par5String);
 
+***
+
 * ModPE.dumpVtable(par1String, par2int);
 * ModPE.getBytesFromTexturePack(par1String);
 * ModPE.getI18n(par1String);
@@ -56,12 +58,14 @@
 * ModPE.showTipMessage(par1String);
 * ModPE.takeScreenshot(par1String);
 
+***
+
 * Level.addParticle(par1Object, par2double, par3double, par4double, par5double, par6double, par7double, par8int);
 * Level.biomeIdToName(par1int);
 * Level.canSeeSky(par1int, par2int, par3int);
 * Level.destroyBlock(par1int, par2int, par3int, par4boolean);
 * Level.dropItem(par1double, par2double, par3double, par4double, par5int, par6int, par7int);
-* Level.executeCommand(par1String);
+* Level.executeCommand(par1String, par2boolean);
 * Level.explode(par1double, par2double, par3double, par4double, par5boolean, par6boolean, par7double);
 * Level.getAddress();
 * Level.getBiome(par1int, par2int);
@@ -86,6 +90,7 @@
 * Level.getTime();
 * Level.getWorldDir();
 * Level.getWorldName();
+* Level.isRemote();
 * Level.playSound(par1double, par2double, par3double, par4String, par5double, par6double);
 * Level.playSoundEnt(par1Object, par2String, par3double, par4double);
 * Level.setBlockExtraData(par1int, par2int, par3int, par4int);
@@ -106,6 +111,8 @@
 * Level.spawnChicken(par1double, par2double, par3double, par4String);
 * Level.spawnCow(par1double, par2double, par3double, par4String);
 * Level.spawnMob(par1double, par2double, par3double, par4int, par5String);
+
+***
 
 * Player.addExp(par1int);
 * Player.addItemCreativeInv(par1int, par2int, par3int);
@@ -161,12 +168,17 @@
 * Player.setSaturation(par1double);
 * Player.setSelectedSlotId(par1int);
 
+***
+
 * Entity.addEffect(par1Object, par2int, par3int, par4int, par5boolean, par6boolean);
 * Entity.getAll();
 * Entity.getAnimalAge(par1Object);
 * Entity.getArmor(par1Object, par2int);
 * Entity.getArmorCustomName(par1Object, par2int);
 * Entity.getArmorDamage(par1Object, par2int);
+* Entity.getCarriedItem(par1Object);
+* Entity.getCarriedItemCount(par1Object);
+* Entity.getCarriedItemData(par1Object);
 * Entity.getEntityTypeId(par1Object);
 * Entity.getExtraData(par1Object, par2String);
 * Entity.getHealth(par1Object);
@@ -176,6 +188,9 @@
 * Entity.getMaxHealth(par1Object);
 * Entity.getMobSkin(par1Object);
 * Entity.getNameTag(par1Object);
+* Entity.getOffhandSlot(par1Object);
+* Entity.getOffhandSlotCount(par1Object);
+* Entity.getOffhandSlotData(par1Object);
 * Entity.getPitch(par1Object);
 * Entity.getRenderType(par1Object);
 * Entity.getRider(par1Object);
@@ -207,6 +222,7 @@
 * Entity.setMaxHealth(par1Object, par2int);
 * Entity.setMobSkin(par1Object, par2String);
 * Entity.setNameTag(par1Object, par2String);
+* Entity.setOffhandSlot(par1Object, par2int, par3int, par4int);
 * Entity.setPosition(par1Object, par2double, par3double, par4double);
 * Entity.setPositionRelative(par1Object, par2double, par3double, par4double);
 * Entity.setRenderType(par1Object, par2Object);
@@ -217,6 +233,8 @@
 * Entity.setVelY(par1Object, par2double);
 * Entity.setVelZ(par1Object, par2double);
 * Entity.spawnMob(par1double, par2double, par3double, par4int, par5String);
+
+***
 
 * Item.addCraftRecipe(par1int, par2int, par3int, par4Scriptable);
 * Item.addFurnaceRecipe(par1int, par2int, par3int);
@@ -231,6 +249,7 @@
 * Item.getUseAnimation(par1int);
 * Item.internalNameToId(par1String);
 * Item.isValidItem(par1int);
+* Item.setAllowOffhand(par1int, par2boolean);
 * Item.setCategory(par1int, par2int);
 * Item.setEnchantType(par1int, par2int, par3int);
 * Item.setHandEquipped(par1int, par2boolean);
@@ -239,6 +258,8 @@
 * Item.setStackedByData(par1int, par2boolean);
 * Item.setUseAnimation(par1int, par2int);
 * Item.translatedNameToId(par1String);
+
+***
 
 * Block.defineBlock(par1int, par2String, par3Object, par4Object, par5Object, par6Object);
 * Block.defineLiquidBlock(par1int, par2String, par3Object, par4Object);
@@ -259,12 +280,16 @@
 * Block.setRenderType(par1int, par2int);
 * Block.setShape(par1int, par2double, par3double, par4double, par5double, par6double, par7double, par8int);
 
+***
+
 * Server.getAddress();
 * Server.getAllPlayerNames();
 * Server.getAllPlayers();
 * Server.getPort();
 * Server.joinServer(par1String, par2int);
 * Server.sendChat(par1String);
+
+***
 
 * // can use preventDefault()
 * function attackHook(attacker, victim)
@@ -300,6 +325,8 @@
 * // can use preventDefault()
 * function useItem(x, y, z, itemid, blockid, side, itemDamage, blockDamage)
 
+***
+
 * ChatColor.AQUA;
 * ChatColor.BEGIN;
 * ChatColor.BLACK;
@@ -320,11 +347,15 @@
 * ChatColor.WHITE;
 * ChatColor.YELLOW;
 
+***
+
 * ItemCategory.DECORATION;
 * ItemCategory.FOOD;
 * ItemCategory.INTERNAL;
 * ItemCategory.MATERIAL;
 * ItemCategory.TOOL;
+
+***
 
 * ParticleType.angryVillager;
 * ParticleType.bubble;
@@ -361,6 +392,8 @@
 * ParticleType.terrain;
 * ParticleType.waterWake;
 * ParticleType.witchspell;
+
+***
 
 * EntityType.ARROW;
 * EntityType.BAT;
@@ -405,6 +438,8 @@
 * EntityType.WOLF;
 * EntityType.ZOMBIE;
 * EntityType.ZOMBIE_VILLAGER;
+
+***
 
 * EntityRenderType.arrow;
 * EntityRenderType.bat;
@@ -454,10 +489,14 @@
 * EntityRenderType.zombie;
 * EntityRenderType.zombiePigman;
 
+***
+
 * ArmorType.boots;
 * ArmorType.chestplate;
 * ArmorType.helmet;
 * ArmorType.leggings;
+
+***
 
 * MobEffect.absorption;
 * MobEffect.blindness;
@@ -467,6 +506,7 @@
 * MobEffect.digSlowdown;
 * MobEffect.digSpeed;
 * MobEffect.effectIds;
+* MobEffect.fatalPoison;
 * MobEffect.fireResistance;
 * MobEffect.harm;
 * MobEffect.heal;
@@ -474,6 +514,7 @@
 * MobEffect.hunger;
 * MobEffect.invisibility;
 * MobEffect.jump;
+* MobEffect.levitation;
 * MobEffect.movementSlowdown;
 * MobEffect.movementSpeed;
 * MobEffect.nightVision;
@@ -484,8 +525,12 @@
 * MobEffect.weakness;
 * MobEffect.wither;
 
+***
+
 * DimensionId.NETHER;
 * DimensionId.NORMAL;
+
+***
 
 * BlockFace.DOWN;
 * BlockFace.EAST;
@@ -494,8 +539,12 @@
 * BlockFace.UP;
 * BlockFace.WEST;
 
+***
+
 * UseAnimation.bow;
 * UseAnimation.normal;
+
+***
 
 * Enchantment.AQUA_AFFINITY;
 * Enchantment.BANE_OF_ARTHROPODS;
@@ -507,11 +556,13 @@
 * Enchantment.FIRE_PROTECTION;
 * Enchantment.FLAME;
 * Enchantment.FORTUNE;
+* Enchantment.FROST_WALKER;
 * Enchantment.INFINITY;
 * Enchantment.KNOCKBACK;
 * Enchantment.LOOTING;
 * Enchantment.LUCK_OF_THE_SEA;
 * Enchantment.LURE;
+* Enchantment.MENDING;
 * Enchantment.POWER;
 * Enchantment.PROJECTILE_PROTECTION;
 * Enchantment.PROTECTION;
@@ -522,6 +573,8 @@
 * Enchantment.SMITE;
 * Enchantment.THORNS;
 * Enchantment.UNBREAKING;
+
+***
 
 * EnchantType.all;
 * EnchantType.axe;
@@ -534,6 +587,8 @@
 * EnchantType.shears;
 * EnchantType.shovel;
 * EnchantType.weapon;
+
+***
 
 * BlockRenderLayer.alpha;
 * BlockRenderLayer.alpha_seasons;
